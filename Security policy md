@@ -1,0 +1,80 @@
+# Security Policy
+
+## Supported Versions
+
+The following versions of Auernyx projects are currently supported with security updates:
+
+| Version | Supported          |
+| ------- | ------------------ |
+| main    | ✅ Active           |
+| Older branches | ❌ Not supported |
+
+We recommend always working against the latest commit on `main`.
+
+## Reporting a Vulnerability
+
+**Please do not report security vulnerabilities through public GitHub issues, pull requests, or discussions.**
+
+If you believe you have found a security vulnerability in any Auernyx-com repository, please report it privately to:
+
+**admin@auernyx.com**
+
+Include as much of the following as possible to help us understand and address the issue quickly:
+
+- A description of the vulnerability and its potential impact
+- The repository and file(s) affected
+- Steps to reproduce or proof-of-concept (if applicable)
+- Any suggested remediation
+
+## Response Timeline
+
+We take security reports seriously and will respond as promptly as possible:
+
+- **Acknowledgement:** Within 72 hours of receiving your report
+- **Initial assessment:** Within 7 days
+- **Resolution or mitigation:** Dependent on severity — critical issues are prioritized immediately
+
+We will keep you informed throughout the process and credit researchers who report valid vulnerabilities if they wish to be acknowledged.
+
+## Governance and Audit Integrity
+
+These repositories operate under a structured AI governance framework including fail-closed
+CI gates, authorization records, and tamper-evident audit logs. Attempts to exploit,
+bypass, or corrupt these governance controls are treated as security incidents and will
+be reported to appropriate authorities where applicable.
+
+If you discover a weakness in the governance infrastructure itself, please report it
+through the same private channel above. Responsible disclosure is appreciated and respected.
+
+## Scope
+
+The following are **in scope** for security reports:
+
+- Authentication or authorization bypass
+- Remote code execution
+- Injection vulnerabilities (SQL, command, etc.)
+- Sensitive data exposure
+- Governance control bypass or manipulation
+- Dependency vulnerabilities with active exploit potential
+
+The following are **out of scope:**
+
+- Theoretical vulnerabilities without demonstrated impact
+- Issues in unsupported branches
+- Social engineering attacks
+- Denial of service without meaningful security impact
+
+## Preferred Languages
+
+We prefer all communications in English.
+
+## Attribution
+
+We follow the principles of responsible disclosure. Researchers who report valid,
+previously unknown vulnerabilities will be credited in release notes unless they
+prefer to remain anonymous.
+
+---
+
+*Maintained by Wyerd AI Governance LLC — wyerd.ai*
+
